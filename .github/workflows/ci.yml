@@ -28,3 +28,6 @@ jobs:
 
       - name: Import smoke test
         run: python -c "import media_downloader as m; print(m.APP_NAME, m.APP_VERSION)"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+

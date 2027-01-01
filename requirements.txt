@@ -1,2 +1,2 @@
-yt-dlp[default]>=2026.12.6
+yt-dlp[default]>=2026.12.12
 sv-ttk>=2.6.1
